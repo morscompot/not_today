@@ -3,7 +3,7 @@ package ru.morse.game;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Application;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration;
 import ru.morse.game.MyGame;
-// писюн
+//
 
 public class DesktopLauncher {
 	public static void main (String[] arg) {
