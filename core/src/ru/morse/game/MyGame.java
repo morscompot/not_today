@@ -9,10 +9,9 @@ import ru.morse.game.screens.LobbyScreen;
 import ru.morse.game.ui.UiFactory;
 
 public class MyGame extends Game {
-	// Базовая безопасная зона (16:9). Всё важное (кнопки, лого, UI) держим внутри 480x270.
-	// Фон в Aseprite рисуй 600x270 — боковые края по 60 px заполнят вытянутые экраны телефонов.
-	public static final float VIRTUAL_WIDTH = 480f;
-	public static final float VIRTUAL_HEIGHT = 270f;
+
+	public static final float VIRTUAL_WIDTH = 320f;
+	public static final float VIRTUAL_HEIGHT = 180f;
 
 	public SpriteBatch batch;
 	public AudioManager audio;
